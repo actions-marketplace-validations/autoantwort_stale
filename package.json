@@ -43,13 +43,13 @@
     "@octokit/core": "^4.2.0",
     "@octokit/plugin-retry": "^4.1.1",
     "lodash.deburr": "^4.1.0",
-    "semver": "^7.5.4"
+    "semver": "^7.7.3"
   },
   "devDependencies": {
     "@types/jest": "^29.5.3",
     "@types/lodash.deburr": "^4.1.6",
     "@types/node": "^20.5.1",
-    "@types/semver": "^7.5.0",
+    "@types/semver": "^7.7.1",
     "@typescript-eslint/eslint-plugin": "^6.2.1",
     "@typescript-eslint/parser": "^6.2.1",
     "@vercel/ncc": "^0.36.1",
